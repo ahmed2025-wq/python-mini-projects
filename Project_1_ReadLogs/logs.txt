@@ -1,0 +1,4 @@
+[2026-12-20 10:00:01] INFO: Starting simulation...
+[2026-12-20 10:00:02] WARNING: Signal 'clk_en' unused in alu.v
+[2026-12-20 10:00:05] ERROR: Parse error in client/ui/top_bar.gd line 42
+[2026-12-20 10:00:06] ERROR: Timeout waiting for ack in uart_tx.v
